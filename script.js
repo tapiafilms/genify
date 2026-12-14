@@ -553,7 +553,6 @@ const MUTE_BTNS = [
   { videoId: 'intentMeterVideo',     btnId: 'intentMeterMuteBtn'     },
   { videoId: 'kabinaVideo',          btnId: 'kabinaMuteBtn'          },
   { videoId: 'kabinaVideo2',         btnId: 'kabinaMuteBtn2'         },
-  { videoId: 'personajeVideo',       btnId: 'personajeMuteBtn'       },
   { videoId: 'accordionAvatarVideo', btnId: 'accordionAvatarMuteBtn' },
   { videoId: 'iphoneVideo',          btnId: 'iphoneVideoMuteBtn'     },
 ];
@@ -603,7 +602,6 @@ makeVideoObserver('intentMeterVideo');
 makeVideoObserver('kabinaVideo');
 makeVideoObserver('kabinaVideo2');
 makeVideoObserver('accordionAvatarVideo');
-makeVideoObserver('personajeVideo');
 
 // ─── Portrait Accordion (handles all instances) ───────────────────────────────
 (function () {
