@@ -253,7 +253,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const products = [
     {
-      demoBtnId: 'recrossDemoBtn',
+      demoUrl: './recross/',
+      demoTitle: 'Recross — Old frames, new stories.',
       title: 'Recross',
       desc: 'Rescatamos bicicletas clásicas de los años 80 y las restauramos con accesorios modernos. Cada pieza es 1 de 1 con video real de su rescate.',
       features: []
@@ -280,9 +281,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const openModal = (i) => {
     const p = products[i];
-    if (p.demoBtnId) {
-      const btn = document.getElementById(p.demoBtnId);
-      if (btn) btn.click();
+    if (p.demoUrl) {
+      const demoModal = document.getElementById('demoModal');
+      const demoModalTitle = document.getElementById('demoModalTitle');
+      const demoIframe = document.getElementById('demoIframe');
+      if (demoModal && demoIframe) {
+        if (demoModalTitle) demoModalTitle.textContent = p.demoTitle || p.title;
+        demoIframe.src = p.demoUrl;
+        demoModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
       return;
     }
     if (p.url) { window.open(p.url, '_blank'); return; }
@@ -558,7 +566,6 @@ const MUTE_BTNS = [
   { videoId: 'intentMeterVideo',     btnId: 'intentMeterMuteBtn'     },
   { videoId: 'kabinaVideo',          btnId: 'kabinaMuteBtn'          },
   { videoId: 'kabinaVideo2',         btnId: 'kabinaMuteBtn2'         },
-  { videoId: 'recrossVideo',         btnId: 'recrossMuteBtn'         },
   { videoId: 'accordionAvatarVideo', btnId: 'accordionAvatarMuteBtn' },
   { videoId: 'iphoneVideo',          btnId: 'iphoneVideoMuteBtn'     },
 ];
@@ -607,7 +614,6 @@ makeVideoObserver('wuflyVideo');
 makeVideoObserver('intentMeterVideo');
 makeVideoObserver('kabinaVideo');
 makeVideoObserver('kabinaVideo2');
-makeVideoObserver('recrossVideo');
 makeVideoObserver('accordionAvatarVideo');
 
 // ─── Portrait Accordion (handles all instances) ───────────────────────────────
@@ -679,7 +685,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // Botones
   const demoBtnDXP      = document.getElementById('demoBtnDXP');
   const kabinaDemoBtn   = document.getElementById('kabinaDemoBtn');
-  const recrossDemoBtn  = document.getElementById('recrossDemoBtn');
   const portraitDemoBtn = document.getElementById('portraitDemoBtn');
   const weddsideDemoBtn = document.getElementById('weddsideDemoBtn');
 
@@ -707,12 +712,6 @@ document.addEventListener('DOMContentLoaded', () => {
   if (kabinaDemoBtn) {
     kabinaDemoBtn.addEventListener('click', () => {
       openDemoModal('./kabina/', 'Kabina — Estudio de Contenido y Cursos');
-    });
-  }
-
-  if (recrossDemoBtn) {
-    recrossDemoBtn.addEventListener('click', () => {
-      openDemoModal('./recross/', 'Recross — Old frames, new stories.');
     });
   }
 
