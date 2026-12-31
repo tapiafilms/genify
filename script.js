@@ -253,9 +253,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const products = [
     {
-      url: 'https://plannia-woad.vercel.app/',
-      title: 'Plannia',
-      desc: 'Tu centro de control personal. Tareas, hábitos, metas y finanzas en un solo lugar, potenciado por IA real que entiende tu contexto.',
+      demoBtnId: 'recrossDemoBtn',
+      title: 'Recross',
+      desc: 'Rescatamos bicicletas clásicas de los años 80 y las restauramos con accesorios modernos. Cada pieza es 1 de 1 con video real de su rescate.',
       features: []
     },
     {
@@ -280,6 +280,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const openModal = (i) => {
     const p = products[i];
+    if (p.demoBtnId) {
+      const btn = document.getElementById(p.demoBtnId);
+      if (btn) btn.click();
+      return;
+    }
     if (p.url) { window.open(p.url, '_blank'); return; }
 
     if (p.tabTarget) {
