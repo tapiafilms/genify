@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RECROSS — Old frames, new stories.</title>
+  <meta name="description" content="Old frames, new stories. Rescatamos cuadros clásicos de los años 80, filmamos su restauración completa y los equipamos con accesorios modernos. Cada pieza es 1 de 1." />
+  <meta name="theme-color" content="#0d0e0d" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement" id="announcementBar" role="region" aria-label="Aviso destacado">
+    <div class="announcement__inner">
+      <p class="announcement__text">
+        <span class="announcement__dot" aria-hidden="true"></span>
+        OLD FRAMES, NEW STORIES · Clásicas de los 80 con accesorios modernos · Piezas 1/1 con video de rescate
+        <a href="#catalogo" class="announcement__link">Ver piezas únicas</a>
+      </p>
+      <button type="button" class="announcement__close" id="closeAnnouncement" aria-label="Cerrar aviso">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M3.5 3.5L10.5 10.5M10.5 3.5L3.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Minimal Editorial Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header__inner">
+      <a href="#inicio" class="brand" aria-label="RECROSS Inicio">
+        <img src="assets/brand/recross-logo-dark.png" alt="RECROSS" class="brand__logo" width="136" height="18" />
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#urbana" class="nav__link">Bicicletas</a>
+        <a href="#historias" class="nav__link">Historias en video</a>
+        <a href="#pasaporte" class="nav__link">Pasaporte 1/1</a>
+        <a href="#catalogo" class="nav__link">Piezas únicas</a>
+        <a href="#renove" class="nav__link">Dona o vende</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="header__text-btn" data-open-modal="testRideModal">Test ride</button>
+        <a href="#catalogo" class="btn btn--pill btn--sm btn--dark">Ver 1 de 1</a>
+        <button type="button" class="bag-btn" id="openCartBtn" aria-label="Abrir bolsa de reserva">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="bag-btn__count" id="cartCount" aria-live="polite">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#urbana" class="mobile-nav__link">Bicicletas</a>
+      <a href="#historias" class="mobile-nav__link">Historias en video</a>
+      <a href="#pasaporte" class="mobile-nav__link">Pasaporte 1/1</a>
+      <a href="#catalogo" class="mobile-nav__link">Piezas únicas</a>
+      <a href="#renove" class="mobile-nav__link">Dona o vende tu bici</a>
+      <button type="button" class="btn btn--pill btn--dark mobile-nav__cta" data-open-modal="testRideModal">Agenda un test ride</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- =========================================================
+         BAND 1 · HERO SHOWCASE (Text Left · Studio Bike Right)
+         ========================================================= -->
+    <section class="showcase showcase--hero" id="inicio" aria-labelledby="hero-title">
+      <div class="showcase__grid" id="urbana">
+        <div class="showcase__content">
+          <div class="showcase__copy">
+            <p class="eyebrow">
+              <span class="eyebrow__pulse" aria-hidden="true"></span>
+              Clásicas de los 80 · Mecánica moderna · Piezas 1 de 1
+            </p>
+            <h1 class="display-title" id="hero-title">
+              Old frames,<br />new stories.
+            </h1>
+            <p class="showcase__lead">
+              Rescatamos cuadros clásicos de los años 80 que llevaban décadas a mal traer, filmamos cada hora de su restauración artesanal y los equipamos con accesorios modernos.
+            </p>
+            <div class="cta-row">
+              <a href="#catalogo" class="btn btn--pill btn--dark">Explorar piezas 1/1</a>
+              <span class="price-hint">Desde $690</span>
+              <button type="button" class="text-link" data-open-story="rc-8421">
+                <span class="mini-play-dot" aria-hidden="true">▶</span>
+                Ver un rescate real
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+
+          <dl class="micro-specs" aria-label="Promesa RECROSS">
+            <div class="micro-specs__item">
+              <dt>Cuadros de época</dt>
+              <dd>Clásicos 1980–1989</dd>
+            </div>
+            <div class="micro-specs__item">
+              <dt>Accesorios modernos</dt>
+              <dd>Transmisión y frenos hoy</dd>
+            </div>
+            <div class="micro-specs__item">
+              <dt>Edición 1 de 1</dt>
+              <dd>Video de rescate + 12m</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="showcase__media showcase__media--hero">
+          <img
+            src="assets/images/hero-bike.png"
+            alt="Bicicleta urbana RECROSS rescatada y restaurada en negro mate grafito con detalles anodizados en verde lima"
+            class="showcase__img showcase__img--hero"
+            width="1152"
+            height="864"
+            fetchpriority="high"
+            decoding="sync"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 2 · GRAVEL & AVENTURA (Studio Bike Left · Text Right)
+         ========================================================= -->
+    <section class="showcase showcase--gravel" id="gravel" aria-labelledby="gravel-title">
+      <div class="showcase__grid showcase__grid--reverse">
+        <div class="showcase__media showcase__media--gravel">
+          <img
+            src="assets/images/gravel-bike.png"
+            alt="Bicicleta gravel RECROSS restaurada en acabado arena mate con neumáticos tan-wall"
+            class="showcase__img showcase__img--gravel"
+            width="1152"
+            height="864"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="showcase__content showcase__content--right" data-reveal>
+          <div class="showcase__copy">
+            <p class="eyebrow eyebrow--plain">Gravel Resto-Mod · Cuadro 1986 · #RC-9104</p>
+            <h2 class="section-title" id="gravel-title">
+              Un cuadro de 1986.<br />Equipado para hoy.
+            </h2>
+            <p class="showcase__story-note">
+              “Llegó tras décadas detenida con cambios de fricción oxidados. Conservamos su acero noble y la rearmamos con grupo moderno Shimano GRX y cubiertas tubeless.”
+            </p>
+            <div class="cta-row">
+              <button type="button" class="btn btn--pill btn--dark" data-open-story="rc-9104">
+                <span aria-hidden="true">▶</span> Ver su restauración
+              </button>
+              <span class="price-hint">Desde $980</span>
+              <button type="button" class="text-link" data-filter-jump="gravel">
+                Ver Gravel 1/1
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+
+          <dl class="micro-specs" aria-label="Especificaciones Gravel">
+            <div class="micro-specs__item">
+              <dt>Cuadro de época</dt>
+              <dd>Acero Cromoly 1986</dd>
+            </div>
+            <div class="micro-specs__item">
+              <dt>Upgrade moderno</dt>
+              <dd>GRX 1x11 + Tubeless 42c</dd>
+            </div>
+            <div class="micro-specs__item">
+              <dt>Disponibilidad</dt>
+              <dd>1 unidad irrepetible</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 3 · RUTA & AERO CARBON (Text Left · Symmetrical Front Right)
+         ========================================================= -->
+    <section class="showcase showcase--road" id="ruta" aria-labelledby="road-title">
+      <div class="showcase__grid">
+        <div class="showcase__content" data-reveal>
+          <div class="showcase__copy">
+            <p class="eyebrow eyebrow--plain">Ruta Neo-Retro · Cuadro 1984 · #RC-8421</p>
+            <h2 class="section-title" id="road-title">
+              Acero de los 80.<br />Precisión moderna.
+            </h2>
+            <p class="showcase__story-note">
+              “Esperó más de veinte años contra una pared húmeda. Respetamos su cuadro clásico de 1984 y le dimos transmisión actual, rodamientos sellados y cockpit moderno.”
+            </p>
+            <div class="cta-row">
+              <button type="button" class="btn btn--pill btn--dark" data-open-story="rc-8421">
+                <span aria-hidden="true">▶</span> Ver película de rescate
+              </button>
+              <span class="price-hint">Desde $1.150</span>
+              <button type="button" class="text-link" data-filter-jump="ruta">
+                Ver Ruta 1/1
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+
+          <dl class="micro-specs" aria-label="Especificaciones Ruta">
+            <div class="micro-specs__item">
+              <dt>Cuadro original</dt>
+              <dd>Cromoly clásico 1984</dd>
+            </div>
+            <div class="micro-specs__item">
+              <dt>Accesorios modernos</dt>
+              <dd>Shimano 105 12v + ruedas</dd>
+            </div>
+            <div class="micro-specs__item">
+              <dt>Certificación</dt>
+              <dd>Video + Pasaporte QR</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="showcase__media showcase__media--road">
+          <img
+            src="assets/images/road-front.png"
+            alt="Vista frontal simétrica de bicicleta de ruta neo-retro restaurada en negro mate con accesorios modernos"
+            class="showcase__img showcase__img--road"
+            width="1152"
+            height="864"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 4 · FULL-BLEED EDITORIAL RESCUE FILM BANNER
+         ========================================================= -->
+    <section class="editorial-banner" id="historias" aria-label="Documental de rescate RECROSS">
+      <img
+        src="assets/images/lifestyle-editorial.jpg"
+        alt="Ciclista junto a su bicicleta RECROSS restaurada tras volver a la vida"
+        class="editorial-banner__img"
+        width="1408"
+        height="792"
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="editorial-banner__scrim" aria-hidden="true"></div>
+      <div class="editorial-banner__overlay">
+        <div class="editorial-banner__top">
+          <span class="editorial-pill">OLD FRAMES, NEW STORIES · CUADRO 1984 · #RC-8421 · 1 DE 1</span>
+          <button type="button" class="editorial-pill editorial-pill--btn" data-open-modal="workshopModal">
+            Protocolo 60 puntos ›
+          </button>
+        </div>
+        <div class="editorial-banner__bottom">
+          <p class="editorial-quote">
+            “Nació en 1984 y pasó décadas cubierta de polvo y óxido.<br />Once horas de taller y accesorios modernos le devolvieron la vida.”
+          </p>
+          <button type="button" class="play-pill" data-open-story="rc-8421">
+            <span class="play-pill__icon" aria-hidden="true">
+              <svg width="10" height="12" viewBox="0 0 10 12" fill="currentColor">
+                <path d="M1 1.2v9.6L9.2 6 1 1.2z"/>
+              </svg>
+            </span>
+            <span>Ver la película del rescate · 02:18</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 4B · RESCATES REALES ("ASÍ LLEGAN AL ATELIER")
+         ========================================================= -->
+    <section class="real-rescues" id="rescates-reales" aria-labelledby="real-rescues-title">
+      <div class="container">
+        <div class="real-rescues__head" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--lime">Archivo fotográfico real · Día 01</p>
+            <h2 class="section-title section-title--light" id="real-rescues-title">
+              Así llegan al atelier.<br /><span>Nadie más les veía futuro.</span>
+            </h2>
+          </div>
+          <p class="real-rescues__lead">
+            Antes del brillo y de los componentes modernos, cada bicicleta empieza exactamente así: óxido, polvo, décadas detenidas y una historia que merece seguir rodando.
+          </p>
+        </div>
+
+        <div class="real-rescues__grid" data-reveal>
+          <article class="rescue-doc-card">
+            <div class="rescue-doc-card__media">
+              <img
+                src="assets/images/real-before-bianchi.jpg"
+                alt="Bicicleta clásica Bianchi blanca de los años 80 en estado inicial con óxido antes de su restauración en RECROSS"
+                class="rescue-doc-card__img rescue-doc-card__img--bianchi"
+                width="720"
+                height="960"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="rescue-doc-badge">● DÍA 01 · RESCATE REAL #RC-8421</span>
+              <span class="rescue-doc-era">BIANCHI · AÑOS 80</span>
+            </div>
+            <div class="rescue-doc-card__body">
+              <h3 class="rescue-doc-card__title">Bianchi Strada 84 Neo-Retro</h3>
+              <p class="rescue-doc-card__quote">“Apoyada contra una chapa durante décadas, con llantas de acero oxidadas, tija tomada por el óxido y cinta deshecha.”</p>
+              <div class="rescue-doc-card__meta">
+                <span>Cuadro clásico Bianchi + transmisión y frenos modernos</span>
+                <button type="button" class="btn btn--pill btn--lime btn--sm" data-open-story="rc-8421">
+                  ▶ Ver rescate
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="rescue-doc-card">
+            <div class="rescue-doc-card__media">
+              <img
+                src="assets/images/real-before-chopper.jpg"
+                alt="Bicicleta clásica Chopper dorada de los años 80 con asiento banana amarillo y respaldo alto antes de su restauración en RECROSS"
+                class="rescue-doc-card__img"
+                width="960"
+                height="720"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="rescue-doc-badge">● DÍA 01 · RESCATE REAL #RC-6012</span>
+              <span class="rescue-doc-era">CHOPPER · AÑOS 80</span>
+            </div>
+            <div class="rescue-doc-card__body">
+              <h3 class="rescue-doc-card__title">Golden Chopper 82 Resto-Mod</h3>
+              <p class="rescue-doc-card__quote">“Asiento banana amarillo, respaldo alto y manillar elevado rescatados de un patio familiar tras décadas esperando volver a la calle.”</p>
+              <div class="rescue-doc-card__meta">
+                <span>Cuadro cruiser de época + rodamientos sellados y mecánica moderna</span>
+                <button type="button" class="btn btn--pill btn--lime btn--sm" data-open-story="rc-6012">
+                  ▶ Ver rescate
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 5 · MEMORIA DE RESCATE & PASAPORTE DIGITAL 1/1
+         ========================================================= -->
+    <section class="passport-section" id="pasaporte" aria-labelledby="passport-title">
+      <div class="container">
+        <header class="section-header section-header--center" data-reveal>
+          <p class="eyebrow eyebrow--plain">Old frames, new stories · Pasaporte Digital 1/1</p>
+          <h2 class="section-title section-title--center" id="passport-title">
+            Cada clásica de los 80 guarda<br />la historia de su regreso
+          </h2>
+          <p class="section-subtitle">
+            Ninguna RECROSS es igual a otra. Rescatamos cuadros originales de los años 80, los equipamos con accesorios modernos y conservamos su video de rescate y pasaporte QR.
+          </p>
+
+          <div class="passport-tabs" role="tablist" aria-label="Seleccionar historia de rescate">
+            <button type="button" class="passport-tab is-active" role="tab" aria-selected="true" data-passport="0">
+              #RC-8421 · Bianchi 1984
+            </button>
+            <button type="button" class="passport-tab" role="tab" aria-selected="false" data-passport="1">
+              #RC-9104 · Touring 1986
+            </button>
+            <button type="button" class="passport-tab" role="tab" aria-selected="false" data-passport="2">
+              #RC-6012 · Chopper 1982
+            </button>
+          </div>
+        </header>
+
+        <!-- Bento Mosaic: Emotional Origin + Before Film Preview + Center Phone + Mechanic Journal -->
+        <div class="bento-mosaic" data-reveal>
+          <!-- Left Column -->
+          <div class="bento-col bento-col--left">
+            <article class="bento-card bento-card--dark">
+              <div class="bento-card__meta">Edición irrepetible</div>
+              <div class="bento-metric bento-metric--lime" id="pCheckpoints">1 de 1</div>
+              <p class="bento-card__desc" id="pOriginBlurb">
+                Encontrada tras cuatro inviernos en un balcón húmedo. Cuando alguien la adopta, no existe otra igual.
+              </p>
+            </article>
+
+            <!-- Archival Before-State Video Preview Card -->
+            <article class="bento-card bento-card--film">
+              <button type="button" class="film-thumb-btn" id="pOpenFilmCard" aria-label="Abrir película de rescate">
+                <img src="assets/images/real-before-bianchi.jpg" alt="Estado inicial real antes de restaurar" class="film-thumb__img" id="pBeforeImg" width="720" height="960" loading="lazy" />
+                <span class="film-thumb__scrim" aria-hidden="true"></span>
+                <span class="film-thumb__rec">● ARCHIVO · DÍA 01</span>
+                <span class="film-thumb__play">
+                  <svg width="11" height="13" viewBox="0 0 10 12" fill="currentColor" aria-hidden="true">
+                    <path d="M1 1.2v9.6L9.2 6 1 1.2z"/>
+                  </svg>
+                  <span id="pFilmDuration">Ver rescate · 02:18</span>
+                </span>
+              </button>
+              <div class="bento-film-caption">
+                <span class="bento-mini-label">Cómo llegó al atelier</span>
+                <strong class="bento-mini-value" id="pArrivalState">Cadena oxidada · Cinta rasgada · 4 años quieta</strong>
+              </div>
+            </article>
+
+            <article class="bento-card bento-card--sky">
+              <div class="bento-card__meta bento-card__meta--dark">Oficio y paciencia</div>
+              <div class="bento-card__headline" id="pHours">11.5 horas</div>
+              <p class="bento-card__sub" id="pCo2">
+                De restauración a mano · −185 kg CO₂ evitados frente a fabricar una nueva.
+              </p>
+            </article>
+          </div>
+
+          <!-- Center Smartphone Mockup -->
+          <div class="bento-col bento-col--phone">
+            <div class="phone-frame" aria-label="Vista previa del Pasaporte Emocional RECROSS">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <div class="phone-statusbar">
+                  <span>9:41</span>
+                  <span class="phone-statusbar__id" id="pSerial">#RC-8421 · 1/1</span>
+                </div>
+
+                <div class="phone-header">
+                  <img src="assets/brand/recross-logo-dark.png" alt="RECROSS" class="phone-logo" width="84" height="11" />
+                  <span class="phone-verified-pill">
+                    <span class="phone-verified-dot"></span>
+                    Única 1/1
+                  </span>
+                </div>
+
+                <div class="phone-bike-card">
+                  <img src="assets/images/catalog-road.jpg" alt="Bicicleta restaurada" class="phone-bike-img" id="pImage" width="400" height="300" />
+                  <div class="phone-bike-info">
+                    <span class="phone-grade" id="pGrade">GRADO A+ · RESCATADA</span>
+                    <h3 class="phone-bike-name" id="pModel">Bianchi Strada 84 Neo-Retro</h3>
+                    <p class="phone-bike-story" id="pStoryTitle">“Apoyada contra una chapa durante décadas”</p>
+                    <p class="phone-bike-spec" id="pSpec">Shimano 105 R7100 12v · Talla M · 9.1 kg</p>
+                  </div>
+                </div>
+
+                <button type="button" class="phone-film-cta" id="pPhoneWatchBtn">
+                  <span class="phone-film-cta__icon" aria-hidden="true">▶</span>
+                  <span>Reproducir video de restauración</span>
+                </button>
+
+                <div class="phone-score-box">
+                  <div class="phone-score-ring">
+                    <strong id="pScore">98</strong>
+                    <span>/100</span>
+                  </div>
+                  <div class="phone-score-copy">
+                    <strong>Certificada en 60 pts</strong>
+                    <p id="pSummary">Rodamientos, frenos y transmisión calibrados en banco.</p>
+                  </div>
+                </div>
+
+                <ul class="phone-checklist" id="pChecklist">
+                  <li><span>Cuadro clásico 1984</span><strong>100% sano</strong></li>
+                  <li><span>Accesorios modernos</span><strong>100% nuevos</strong></li>
+                  <li><span>Video de rescate HD</span><strong>Incluido</strong></li>
+                  <li><span>Garantía RECROSS</span><strong>12 meses</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="bento-col bento-col--right">
+            <article class="bento-card bento-card--light">
+              <div class="bento-card__meta bento-card__meta--muted">Renacimiento mecánico</div>
+              <h3 class="bento-card__title">Lista para escribir kilómetros nuevos contigo.</h3>
+              <div class="health-meter" aria-hidden="true">
+                <div class="health-meter__bar">
+                  <span class="health-meter__fill" id="pHealthFill" style="width: 98%;"></span>
+                </div>
+                <div class="health-meter__labels">
+                  <strong>Renacida</strong>
+                  <span id="pHealthPct">98% de vida útil</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-card bento-card--charcoal">
+              <div class="bento-card__meta">Diario del mecánico que la salvó</div>
+              <p class="bento-quote" id="pMechanicNote">
+                “Cuando entró tenía la cadena soldada por el óxido y el manillar rasgado. Al escuchar el primer clic limpio del cambio supimos que había vuelto.”
+              </p>
+              <span class="bento-author" id="pMechanicAuthor">Martín Vega · Atelier #04</span>
+            </article>
+
+            <article class="bento-card bento-card--stats">
+              <div class="bento-stats-top">
+                <div>
+                  <span class="bento-mini-label">Ahorro frente a nueva</span>
+                  <div class="bento-big-num" id="pSavings">42%</div>
+                </div>
+                <div class="dot-matrix" aria-hidden="true">
+                  <span class="is-lit"></span><span class="is-lit"></span><span class="is-lit"></span><span class="is-lit"></span><span class="is-lit"></span>
+                  <span class="is-lit"></span><span class="is-lit"></span><span class="is-lit"></span><span class="is-lit"></span><span></span>
+                  <span class="is-lit"></span><span class="is-lit"></span><span class="is-lit"></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="bento-stats-foot">
+                <span>Valor nueva: <s id="pRetail">$3.250</s></span>
+                <strong>Pieza 1/1 <span id="pPrice">$1.890</span></strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 6 · CATÁLOGO DE PIEZAS ÚNICAS 1/1
+         ========================================================= -->
+    <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog-head" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--plain">Colección Resto-Mod 80s · Solo 1 unidad por historia</p>
+            <h2 class="section-title" id="catalog-title">Clásicas de los 80 listas para rodar hoy</h2>
+          </div>
+          <p class="catalog-count" id="catalogCount" aria-live="polite">6 piezas irrepetibles hoy</p>
+        </div>
+
+        <div class="catalog-toolbar" role="region" aria-label="Filtros de catálogo">
+          <div class="filter-group" id="categoryFilters" role="group" aria-label="Filtrar por disciplina">
+            <button type="button" class="filter-pill is-active" data-category="all">Todas</button>
+            <button type="button" class="filter-pill" data-category="ruta">Ruta</button>
+            <button type="button" class="filter-pill" data-category="gravel">Gravel</button>
+            <button type="button" class="filter-pill" data-category="urbana">Urbana</button>
+          </div>
+
+          <div class="toolbar-right">
+            <div class="size-group" id="sizeFilters" role="group" aria-label="Filtrar por talla">
+              <span class="size-group__label">Talla:</span>
+              <button type="button" class="size-chip is-active" data-size="all">Todas</button>
+              <button type="button" class="size-chip" data-size="S">S</button>
+              <button type="button" class="size-chip" data-size="M">M</button>
+              <button type="button" class="size-chip" data-size="L">L</button>
+            </div>
+
+            <label class="sort-wrap">
+              <span class="visually-hidden">Ordenar catálogo</span>
+              <select id="sortSelect" class="sort-select">
+                <option value="featured">Historias destacadas</option>
+                <option value="price-asc">Menor precio</option>
+                <option value="price-desc">Mayor precio</option>
+                <option value="discount-desc">Mayor ahorro</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAND 7 · DARK OBSIDIAN RESCATE / TRADE-IN ("SALVA TU BICI")
+         ========================================================= -->
+    <section class="tradein-section" id="renove" aria-labelledby="tradein-title">
+      <div class="container tradein-grid">
+        <div class="tradein-copy" data-reveal>
+          <img src="assets/brand/recross-logo-light.png" alt="RECROSS" class="tradein-logo" width="160" height="21" />
+          <p class="eyebrow eyebrow--lime">Old frames, new stories · Rescate circular</p>
+          <h2 class="section-title section-title--light" id="tradein-title">
+            ¿Tienes una bici de los 80 olvidada?<br /><span>Nosotros la devolvemos a la vida.</span>
+          </h2>
+          <p class="tradein-lead">
+            Aunque lleve décadas detenida, oxidada o sin funcionar, rescatamos tu cuadro clásico en video, lo renovamos con accesorios modernos y te ofrecemos pago inmediato o <strong>+15% en crédito</strong> para tu próxima RECROSS 1/1.
+          </p>
+
+          <ol class="tradein-steps">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <strong>Tasación transparente en segundos</strong>
+                <p>Calcula el rango real según disciplina, año y estado actual.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <strong>Retiro asegurado y filmación de su nueva vida</strong>
+                <p>Si quieres, te enviamos el video cuando vuelva a rodar con su nuevo dueño.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <strong>Pago inmediato o +15% en crédito</strong>
+                <p>Transferencia en 24h al recibirla en nuestro atelier.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="estimator-card" data-reveal>
+          <div class="estimator-card__head">
+            <span class="estimator-tag">SIMULADOR DE RESCATE</span>
+            <span class="estimator-live">Respuesta en vivo</span>
+          </div>
+
+          <div class="estimator-group">
+            <span class="estimator-label">Tipo de bicicleta</span>
+            <div class="estimator-options" data-est-group="type">
+              <button type="button" class="est-btn is-active" data-value="ruta">Ruta</button>
+              <button type="button" class="est-btn" data-value="gravel">Gravel</button>
+              <button type="button" class="est-btn" data-value="urbana">Urbana</button>
+            </div>
+          </div>
+
+          <div class="estimator-group">
+            <span class="estimator-label">Época del cuadro</span>
+            <div class="estimator-options" data-est-group="year">
+              <button type="button" class="est-btn is-active" data-value="80s">Años 80 (1980–1989)</button>
+              <button type="button" class="est-btn" data-value="90s">Años 90 (1990–1999)</button>
+              <button type="button" class="est-btn" data-value="modern">2000 en adelante</button>
+            </div>
+          </div>
+
+          <div class="estimator-group">
+            <span class="estimator-label">Estado actual</span>
+            <div class="estimator-options" data-est-group="condition">
+              <button type="button" class="est-btn is-active" data-value="mint">Buen estado</button>
+              <button type="button" class="est-btn" data-value="good">Detenida / necesita service</button>
+              <button type="button" class="est-btn" data-value="service">Muy a mal traer (rescate total)</button>
+            </div>
+          </div>
+
+          <div class="estimator-result">
+            <div class="estimator-result__col">
+              <span>Pago directo estimado</span>
+              <strong id="estCash">$920 – $1.140</strong>
+            </div>
+            <div class="estimator-result__divider" aria-hidden="true"></div>
+            <div class="estimator-result__col estimator-result__col--lime">
+              <span>Crédito RECROSS (+15%)</span>
+              <strong id="estCredit">$1.060 – $1.310</strong>
+            </div>
+          </div>
+
+          <form class="estimator-form" id="tradeInForm">
+            <label class="visually-hidden" for="tradeEmail">Tu correo electrónico</label>
+            <input type="email" id="tradeEmail" required placeholder="tu@correo.com · tasación exacta" />
+            <button type="submit" class="btn btn--pill btn--lime">Solicitar tasación</button>
+          </form>
+          <p class="estimator-feedback" id="tradeFeedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       BAND 8 · ARCHITECTURAL FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/recross-logo-light.png" alt="RECROSS" class="footer-logo" width="144" height="19" />
+          <p class="footer-slogan">Old frames, new stories.</p>
+          <p class="footer-tagline">
+            Rescatamos cuadros clásicos de los años 80, documentamos cada historia en video y los devolvemos a la calle con accesorios modernos.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <label class="visually-hidden" for="newsletterEmail">Suscríbete a nuevos rescates</label>
+            <input type="email" id="newsletterEmail" required placeholder="Recibe cada nuevo rescate en video" />
+            <button type="submit" class="btn btn--pill btn--lime btn--sm">Unirme</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Piezas 1/1</h3>
+            <ul>
+              <li><a href="#catalogo" data-filter-jump="all">Todas las piezas 1/1</a></li>
+              <li><a href="#catalogo" data-filter-jump="ruta">Ruta Clásica 80s</a></li>
+              <li><a href="#catalogo" data-filter-jump="gravel">Gravel Resto-Mod</a></li>
+              <li><a href="#catalogo" data-filter-jump="urbana">Urbanas de Época</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Atelier &amp; Cine</h3>
+            <ul>
+              <li><button type="button" class="footer-link-btn" data-open-story="rc-8421">Ver rescate destacado</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-modal="workshopModal">Inspección 60 puntos</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-modal="gradesModal">Guía de grados A+ / A</button></li>
+              <li><a href="#renove">Rescata tu bici (+15%)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Confianza</h3>
+            <ul>
+              <li><button type="button" class="footer-link-btn" data-open-modal="testRideModal">Agenda un test ride</button></li>
+              <li><a href="#pasaporte">Pasaporte Digital QR</a></li>
+              <li><a href="#catalogo">14 días de prueba</a></li>
+              <li><a href="#catalogo">Garantía 12 meses</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 RECROSS · Old frames, new stories.</p>
+        <div class="footer-badges">
+          <span>1 de 1 certificada</span>
+          <span>Video de rescate HD</span>
+          <span>Garantía 12m</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       CINEMATIC 1-OF-1 STORY FILM & BEFORE/AFTER MODAL
+       ========================================================= -->
+  <dialog class="modal modal--cinema" id="storyFilmModal" closedby="any" aria-labelledby="storyModalTitle">
+    <div class="cinema-shell">
+      <div class="cinema-topbar">
+        <div class="cinema-topbar__left">
+          <span class="cinema-badge-1of1" id="storySerialBadge">PIEZA 1 DE 1 · #RC-8421</span>
+          <h2 class="cinema-title" id="storyModalTitle">RECROSS Carbon Aero R1</h2>
+          <p class="cinema-story-sub" id="storyModalQuote">“Cuatro inviernos en un balcón”</p>
+        </div>
+
+        <div class="cinema-topbar__right">
+          <div class="cinema-mode-switch" role="tablist" aria-label="Modo de visualización">
+            <button type="button" class="cinema-mode-btn is-active" role="tab" aria-selected="true" data-cinema-mode="film">
+              ▶ Película del rescate
+            </button>
+            <button type="button" class="cinema-mode-btn" role="tab" aria-selected="false" data-cinema-mode="compare">
+              ⇄ Antes / Después
+            </button>
+          </div>
+          <button type="button" class="modal__close modal__close--dark" data-close-modal aria-label="Cerrar historia">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mode 1: Real HTML5 Restoration Film Player -->
+      <div class="cinema-stage" id="cinemaFilmView">
+        <div class="video-viewport">
+          <video
+            id="rescueVideo"
+            class="rescue-video"
+            playsinline
+            muted
+            loop
+            preload="metadata"
+          ></video>
+
+          <div class="video-hud-top">
+            <span class="video-chapter-pill" id="videoChapterPill">CAPÍTULO 01 · ASÍ LLEGÓ</span>
+            <span class="video-hours-pill" id="videoHoursPill">11.5 H DE RESTAURACIÓN</span>
+          </div>
+
+          <div class="video-subtitle-bar" aria-live="polite">
+            <p class="video-subtitle" id="videoSubtitle">
+              “Llegó tras cuatro inviernos en un balcón: cadena trabada por el óxido y cubiertas sin vida.”
+            </p>
+          </div>
+        </div>
+
+        <div class="video-controls">
+          <button type="button" class="video-play-btn" id="videoPlayToggle" aria-label="Reproducir o pausar video">
+            <span id="videoPlayIcon">❚❚</span>
+          </button>
+
+          <div class="video-scrubber-wrap">
+            <div class="video-chapters" role="group" aria-label="Capítulos del rescate">
+              <button type="button" class="chapter-btn is-active" data-seek="0">01 · Así llegó</button>
+              <button type="button" class="chapter-btn" data-seek="4.2">02 · En el atelier</button>
+              <button type="button" class="chapter-btn" data-seek="8.2">03 · Renacida 1/1</button>
+            </div>
+            <input type="range" id="videoScrubber" class="video-scrubber" min="0" max="100" value="0" step="0.5" aria-label="Línea de tiempo del video" />
+          </div>
+
+          <span class="video-time" id="videoTime">00:00 / 00:12</span>
+        </div>
+      </div>
+
+      <!-- Mode 2: Interactive Pixel-Aligned Before / After Slider -->
+      <div class="compare-stage" id="cinemaCompareView" hidden>
+        <div class="compare-box" id="compareBox" style="--split: 50%;">
+          <img src="assets/images/catalog-road.jpg" alt="Bicicleta restaurada" class="compare-img compare-img--after" id="compareAfterImg" />
+          <div class="compare-before-clip">
+            <img src="assets/images/before-road.jpg" alt="Estado inicial antes de restaurar" class="compare-img compare-img--before" id="compareBeforeImg" />
+          </div>
+          <span class="compare-tag compare-tag--before">DÍA 01 · ASÍ LLEGÓ</span>
+          <span class="compare-tag compare-tag--after">RENACIDA · 1 DE 1</span>
+          <div class="compare-handle" aria-hidden="true">
+            <span class="compare-handle__line"></span>
+            <span class="compare-handle__knob">⇄</span>
+          </div>
+          <input type="range" id="compareSlider" class="compare-range" min="4" max="96" value="50" aria-label="Deslizar para comparar el antes y el después" />
+        </div>
+        <p class="compare-hint">Desliza para ver cómo llegó al taller y cómo vuelve a rodar hoy.</p>
+      </div>
+
+      <!-- Bottom Split: Sentimental Diary + 60-Point Spec Sheet -->
+      <div class="cinema-details" id="storyDetailBody">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Workshop 60-Point Refurbishment Modal -->
+  <dialog class="modal modal--wide" id="workshopModal" closedby="any" aria-labelledby="workshopModalTitle">
+    <div class="modal__head">
+      <div>
+        <p class="eyebrow eyebrow--plain">Oficio &amp; Precisión</p>
+        <h2 class="modal__title" id="workshopModalTitle">Cómo devolvemos la vida a cada bicicleta en 60 puntos</h2>
+      </div>
+      <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="workshop-steps">
+      <article class="workshop-step">
+        <span class="workshop-step__num">01</span>
+        <h3>Recepción, Memoria y Ultrasonido</h3>
+        <p>Grabamos el estado exacto en el que llega, validamos su origen y escaneamos el cuadro para garantizar integridad estructural absoluta.</p>
+      </article>
+      <article class="workshop-step">
+        <span class="workshop-step__num">02</span>
+        <h3>Desarme Completo y Baño Ultrasónico</h3>
+        <p>Cada tornillo, rodamiento y engranaje se desmonta y se limpia en ultrasonido hasta eliminar años de óxido, polvo y desgaste.</p>
+      </article>
+      <article class="workshop-step">
+        <span class="workshop-step__num">03</span>
+        <h3>Accesorios y Mecánica 100% Modernos</h3>
+        <p>Conservamos el carácter del cuadro clásico de los 80 y lo equipamos con transmisión actual, rodamientos sellados, frenos modernos, cubiertas y periféricos nuevos.</p>
+      </article>
+      <article class="workshop-step">
+        <span class="workshop-step__num">04</span>
+        <h3>Edición del Film y Pasaporte 1/1</h3>
+        <p>Cerramos su película de restauración, firmamos el diario del mecánico y emitimos su Pasaporte QR con garantía de 12 meses.</p>
+      </article>
+    </div>
+
+    <div class="modal__foot">
+      <span class="modal__note">Cada rescate toma entre 8 y 13 horas de taller dedicado</span>
+      <a href="#catalogo" class="btn btn--pill btn--dark" data-close-modal>Explorar piezas 1/1</a>
+    </div>
+  </dialog>
+
+  <!-- Condition Grades Guide Modal -->
+  <dialog class="modal" id="gradesModal" closedby="any" aria-labelledby="gradesModalTitle">
+    <div class="modal__head">
+      <div>
+        <p class="eyebrow eyebrow--plain">Carácter &amp; Estética</p>
+        <h2 class="modal__title" id="gradesModalTitle">Guía de Grados RECROSS</h2>
+      </div>
+      <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="grades-list">
+      <div class="grade-box grade-box--aplus">
+        <div class="grade-box__top">
+          <span class="grade-pill grade-pill--lime">GRADO A+ · RENACIDA</span>
+          <span>96–100 / 100</span>
+        </div>
+        <p>Mecánica restaurada a estándar de fábrica y acabado estético impecable. Incluye su película de rescate HD y garantía de 12 meses.</p>
+      </div>
+      <div class="grade-box">
+        <div class="grade-box__top">
+          <span class="grade-pill">GRADO A · CON CARÁCTER</span>
+          <span>90–95 / 100</span>
+        </div>
+        <p>Exactamente la misma restauración mecánica de 60 puntos y garantía. Conserva alguna mínima marca cosmética honesta de su vida anterior.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Test Ride Booking Modal -->
+  <dialog class="modal" id="testRideModal" closedby="any" aria-labelledby="testRideTitle">
+    <div class="modal__head">
+      <div>
+        <p class="eyebrow eyebrow--plain">Atelier &amp; Showroom</p>
+        <h2 class="modal__title" id="testRideTitle">Ven a conocerla en persona</h2>
+      </div>
+      <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <form class="booking-form" id="testRideForm">
+      <div class="form-row">
+        <label for="trName">Nombre completo</label>
+        <input id="trName" type="text" required placeholder="Ej. Sofía Morales" />
+      </div>
+      <div class="form-row">
+        <label for="trEmail">Correo electrónico</label>
+        <input id="trEmail" type="email" required placeholder="sofia@correo.com" />
+      </div>
+      <div class="form-grid-2">
+        <div class="form-row">
+          <label for="trDiscipline">Disciplina</label>
+          <select id="trDiscipline">
+            <option value="Ruta">Ruta Clásica 80s</option>
+            <option value="Gravel">Gravel Resto-Mod</option>
+            <option value="Urbana">Urbana de Época</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="trDate">Fecha preferida</label>
+          <input id="trDate" type="date" required />
+        </div>
+      </div>
+      <button type="submit" class="btn btn--pill btn--dark btn--full">Confirmar visita al atelier</button>
+      <p class="form-feedback" id="testRideFeedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <dialog class="drawer" id="cartDrawer" closedby="any" aria-labelledby="cartDrawerTitle">
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h2 id="cartDrawerTitle">Tu reserva 1 de 1</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar bolsa">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="drawer__body" id="cartItems">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="drawer__foot" id="cartFooter">
+        <div class="cart-summary-row cart-summary-row--savings">
+          <span>Ahorro circular + Video HD incluido</span>
+          <strong id="cartSavings">$0</strong>
+        </div>
+        <div class="cart-summary-row cart-summary-row--total">
+          <span>Total (envío asegurado gratis)</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button type="button" class="btn btn--pill btn--dark btn--full" id="checkoutBtn">Finalizar reserva 1/1</button>
+        <p class="cart-checkout-msg" id="checkoutMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

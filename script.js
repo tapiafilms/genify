@@ -553,6 +553,7 @@ const MUTE_BTNS = [
   { videoId: 'intentMeterVideo',     btnId: 'intentMeterMuteBtn'     },
   { videoId: 'kabinaVideo',          btnId: 'kabinaMuteBtn'          },
   { videoId: 'kabinaVideo2',         btnId: 'kabinaMuteBtn2'         },
+  { videoId: 'recrossVideo',         btnId: 'recrossMuteBtn'         },
   { videoId: 'accordionAvatarVideo', btnId: 'accordionAvatarMuteBtn' },
   { videoId: 'iphoneVideo',          btnId: 'iphoneVideoMuteBtn'     },
 ];
@@ -601,6 +602,7 @@ makeVideoObserver('wuflyVideo');
 makeVideoObserver('intentMeterVideo');
 makeVideoObserver('kabinaVideo');
 makeVideoObserver('kabinaVideo2');
+makeVideoObserver('recrossVideo');
 makeVideoObserver('accordionAvatarVideo');
 
 // ─── Portrait Accordion (handles all instances) ───────────────────────────────
@@ -672,6 +674,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Botones
   const demoBtnDXP      = document.getElementById('demoBtnDXP');
   const kabinaDemoBtn   = document.getElementById('kabinaDemoBtn');
+  const recrossDemoBtn  = document.getElementById('recrossDemoBtn');
   const portraitDemoBtn = document.getElementById('portraitDemoBtn');
   const weddsideDemoBtn = document.getElementById('weddsideDemoBtn');
 
@@ -699,6 +702,12 @@ document.addEventListener('DOMContentLoaded', () => {
   if (kabinaDemoBtn) {
     kabinaDemoBtn.addEventListener('click', () => {
       openDemoModal('./kabina/', 'Kabina — Estudio de Contenido y Cursos');
+    });
+  }
+
+  if (recrossDemoBtn) {
+    recrossDemoBtn.addEventListener('click', () => {
+      openDemoModal('./recross/', 'Recross — Old frames, new stories.');
     });
   }
 
